@@ -1,334 +1,111 @@
 <div align="center">
-  
-  <!-- Clean Minimalistic Header -->
-  ![Header](https://capsule-render.vercel.app/api?type=rect&color=3E1E68&height=200&section=header&text=Kruthi%20Krishna&fontSize=60&fontColor=FFACAC&fontAlignY=50&desc=Frontend%20Developer%20%7C%20Data%20Science%20Enthusiast&descAlignY=70&descSize=16&descColor=E45A92)
-  
-  <!-- Dynamic Typing Effect -->
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&pause=1000&color=FFACAC&center=true&vCenter=true&width=1000&lines=Frontend+Web+Developer+%7C+Building+Beautiful+Interfaces;2nd+Year+ISE+%40+RVCE+Bangalore;Data+Science+Explorer+%7C+Problem+Solver;React+%7C+Vue.js+%7C+Laravel+%7C+Tailwind+CSS)](https://git.io/typing-svg)
-  
-  <!-- Social Links with Purple-Pink Theme -->
-  <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=kriidevx&style=for-the-badge&color=E45A92&labelColor=3E1E68" alt="Profile Views">
-    <a href="https://linkedin.com/in/kruthi-krishna-ba40072a0"><img src="https://img.shields.io/badge/LinkedIn-E45A92?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-    <a href="mailto:avkruthikrishna.is24@rvce.edu.in"><img src="https://img.shields.io/badge/Email-FFACAC?style=for-the-badge&logo=gmail&logoColor=5D2F77"></a>
-    <a href="https://github.com/kriidevx"><img src="https://img.shields.io/badge/GitHub-5D2F77?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://kruthikrishna.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg" />
+      <img alt="Kruthi Krishna — Systems & Applied AI Overview" src="./light_mode.svg" width="100%" />
+    </picture>
+  </a>
+
+  <br/><br/>
+
+  <p>
+    <a href="https://kruthikrishna.vercel.app"><img src="https://img.shields.io/badge/Portfolio-kruthikrishna.vercel.app-163d9a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://hardzy.shop"><img src="https://img.shields.io/badge/Live_Startup-hardzy.shop-0e4a23?style=flat-square&logo=shopify&logoColor=white" alt="Hardzy" /></a>
+    <a href="https://kruthikrishna.vercel.app/Kruthi_Krishna_Resume.pdf"><img src="https://img.shields.io/badge/Résumé-1--Page_PDF-9a4906?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+    <a href="https://www.linkedin.com/in/kruthi-krishna/"><img src="https://img.shields.io/badge/LinkedIn-kruthi--krishna-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://x.com/KruthiKrishna17"><img src="https://img.shields.io/badge/X-@KruthiKrishna17-111111?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+    <a href="https://paxel.ycombinator.com/results/zei0zigd"><img src="https://img.shields.io/badge/YC_Paxel-144,577_LOC_Verified-f26522?style=flat-square&logo=ycombinator&logoColor=white" alt="YC Paxel" /></a>
   </p>
 
+  <!-- Animated Dot-Matrix, OLED & Theme-Adaptive Telemetry Cards -->
+  <p align="center">
+    <a href="https://hardzy.shop">
+      <img src="./cards/dotmatrix-telemetry.svg" width="410" alt="Production & National Telemetry" />
+    </a>
+    <a href="https://kruthikrishna.vercel.app/#selected">
+      <img src="./cards/oled-benchmarks.svg" width="410" alt="Retrieval & Edge-AI Benchmarks" />
+    </a>
+  </p>
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/languages-dark.svg" />
+      <img src="./cards/languages-light.svg" width="410" alt="Commit-Weighted Languages" />
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/systems-dark.svg" />
+      <img src="./cards/systems-light.svg" width="410" alt="Flagship Systems" />
+    </picture>
+  </p>
 </div>
 
-<!-- Animated Girl Coding GIF -->
-<div align="center">
-  <img src="https://media1.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif?cid=6c09b952m4jet1y2owqkdqd7tqcvxpzxd16rl71t5aid1tp6&ep=v1_internal_gif_by_id&rid=giphy.gif&ct=g" width="400">
-</div>
+---
 
-<br>
+### Flagship Systems, Patents & Research
 
-## 💼 About Me
+| System | Core Mechanism | Proof / Recognition |
+| :--- | :--- | :--- |
+| **[Hardzy](https://hardzy.shop)** | 2-pass Visual RAG + `pgvector` HNSW $\oplus$ `BM25` RRF ($k=60$) + `Qwen3-8B` $\Delta_{\text{fam}}$ margin + 392-LOC `SECURITY DEFINER` SQL RPC + 7-persona bilingual BOM gate | **144,577 LOC** solo · **2,389 SKUs** · **15 paying accounts (73% reorder)** |
+| **[StepSense Pro](https://github.com/kriidevx/stepsense-pro) & [GaitGuard](https://github.com/kriidevx/gaitguard)** | Dual-core ESP32 FreeRTOS piezo-resistive insole (`Core 1` 50 Hz ADC/IMU) + $O(N)$ `FastDTW` + LP Branch-and-Bound (`>95%` state pruning) | **Samsung Solve for Tomorrow #2 Nationwide** (of 39,000+) · **2nd Patent Pending** · **[The Hindu](https://www.thehindu.com/news/national/karnataka/two-bengaluru-students-selected-for-finals-of-indias-young-innovators-samsung-solve-2026/article71571896.ece)** |
+| **ENCOREGY Nanogenerator** | Hygroelectric & triboelectric droplet/footstep energy harvesting modeled via Arduino + MATLAB | **Indian Utility Patent Filed** (`App No. 202641084812`) · **100/100 RVCE Best Project** |
+| **3D Facial Kinematic Forensics** | 478-pt 3D mesh decoupling 6-DoF pose from jaw/lip velocity $\times F_0$ prosody + `wav2vec 2.0 × DINOv2` Helmholtz energy OOD + `HDBSCAN` | **First-Author Research** (Dept. of ISE, RVCE Bengaluru, 2026) · **20-p ICMR FIW Grant Co-Author** |
+| **[FEM-NET](https://github.com/kriidevx/fem-net)** | Flower (`flwr`) + Byzantine-resilient Multi-Krum pairwise $L_2^2$ clinical federated ML + sub-second PubMed RAG | **Google DeepMind Hackathon Top 10** · **WitcHunt Finalist** · **0.83+ ROC AUC** (8K+ records) |
+| **[Mnemo](https://github.com/kriidevx/mnemo)** | React Native + `llama.rn` C++ `Qwen2.5-1.5B` Q4_K_M GGUF (`n_gpu_layers: 99`) + `<5 ms` Ebbinghaus SQLite memory DAG | **Top-10 National AI Ranking** · 100% offline, zero cloud |
+| **[VoiceGuard-AI](https://github.com/kriidevx/VoiceGuard-AI)** | 3-channel $[M, \Delta M, \Delta^2 M]$ Mel-velocity/acceleration CNN + Android live detector | **Google Vision 2047 Top 10 Nationally** (of 145+ teams) · **94% acc in `<100 ms`** |
+| **[BharosaPay](https://github.com/kriidevx/bharosa-pay) & [AlgoVibe](https://github.com/kriidevx/algovibe)** | Coupled `User ↔ Device_ID` bipartite UPI fraud graph (42 vectors); 5-key Round-Robin 429 failover AI judge | **10,000+ builders in 11 days** (Tech4Bharat ₹15L RAG grader) · **[algovibervce.vercel.app](https://algovibervce.vercel.app)** |
 
-```typescript
-interface Developer {
-  name: string;
-  university: string;
-  role: string;
-  year: string;
-  interests: string[];
-  currentFocus: string[];
-  techStack: string[];
-}
+<details>
+<summary><strong>Expand System Architecture Blueprints (Mermaid)</strong></summary>
+<br/>
 
-const kruthi: Developer = {
-  name: "Kruthi Krishna",
-  university: "RVCE Bangalore - Information Science Engineering",
-  role: "Frontend Web Developer",
-  year: "2nd Year",
-  interests: [
-    "Building intuitive user interfaces",
-    "Data science and analytics",
-    "Full-stack web development"
-  ],
-  currentFocus: [
-    "Modern frontend frameworks and libraries",
-    "Data visualization techniques",
-    "Scalable application architecture"
-  ],
-  techStack: [
-    "React", "Vue.js", "Next.js", "Tailwind CSS", "ShadCN UI",
-    "Laravel", "Vite", "Docker", "AWS S3", "Supabase",
-    "C#", "C++", "Python", "C"
-  ]
-};
+#### 1. Hardzy — 2-Pass Visual RAG, Inter-Family Margin Reranking & Pessimistic PL/pgSQL Kernel
+```mermaid
+flowchart LR
+  subgraph Ingress["1 · Multimodal Ingress"]
+    IMG["Part Photo /<br/>Sarvam saaras:v3 Voice"] --> VLM["2-Pass GPT-4o-mini<br/>Structured Spec Extractor"]
+    IMG --> SAFE["0x08-Hardened Hazard<br/>& >₹15K Staff Gate"]
+  end
+  subgraph RAG["2 · Hybrid RRF + Family-Margin Gate (2,389 SKUs)"]
+    VLM --> HNSW["pgvector HNSW (1536-d)"]
+    VLM --> BM25["PostgreSQL tsvector BM25"]
+    HNSW & BM25 --> RRF["Reciprocal Rank Fusion (k=60)"]
+    RRF --> Q8B["Qwen3-Reranker-8B<br/>Δ_fam Margin + Size Grouping"]
+  end
+  subgraph SQL["3 · 392-LOC SECURITY DEFINER SQL Kernel"]
+    Q8B --> ADV["pg_advisory_xact_lock"]
+    ADV --> SORT["Sorted UUID FOR UPDATE"]
+    SORT --> WA["HMAC Razorpay + 14-Flow WA"]
+  end
 ```
 
-## 🏆 Achievements & Highlights
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-### 🎯 AlgoVibe Host
-**Coding Club Event**
-
-Organized college-wide coding event for entire ISE Department
-
-**100+ Registrations**  
-**30+ Teams**
-
-`Event Management` `Leadership`
-
-</td>
-<td align="center" width="33%">
-
-### 🥉 CloneFest 2025
-**3rd Place Winner**
-
-RVCE College-Wide Hackathon  
-3 Week Intensive Event
-
-**Top 3 Finish**
-
-`Full-Stack Dev` `Problem Solving`
-
-</td>
-<td align="center" width="33%">
-
-### 💡 ThinkSprint 2025
-**Finalist**
-
-Competed against top developers in innovation challenge
-
-**Selected Finalist**
-
-`Innovation` `Hackathon`
-
-</td>
-</tr>
-</table>
-
-</div>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=react,vue,nextjs,vite,typescript,javascript,html,css,tailwind,sass&theme=light" />
-
-### Backend & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=laravel,nodejs,python,cs,cpp,c,docker,aws,supabase,firebase&theme=light" />
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel,threejs&theme=light" />
-
-</div>
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🏆 AlgoVibe Contest Platform
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-E45A92?style=for-the-badge&logo=vercel&logoColor=white)](https://algovibervce.vercel.app/)
-
-Complete hackathon management system with multi-role dashboards for admins, evaluators, and participants.
-
-**Key Features:**
-- Multi-role authentication
-- Dynamic problem statement panel
-- Real-time evaluation workflow
-- Live leaderboard & analytics
-
-`React` `Tailwind CSS` `Supabase` `Next.js`
-
-</td>
-<td width="50%">
-
-### 🎮 Three.js Golf Game
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-E45A92?style=for-the-badge&logo=vercel&logoColor=white)](https://golf-game-psi.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-FFACAC?style=for-the-badge&logo=github&logoColor=5D2F77)](https://github.com/Bhavya-Chawat/golf_game)
-
-Immersive 3D golf experience with realistic physics and stunning visuals.
-
-**Highlights:**
-- Realistic ball physics
-- Beautiful 3D environments
-- Intuitive controls
-- Responsive design
-
-`Three.js` `JavaScript` `WebGL` `Vite`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 📸 Laravel Gallery Platform
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-E45A92?style=for-the-badge&logo=vercel&logoColor=white)](https://clone-fest-gallery.vercel.app/)
-
-Sophisticated image management platform with advanced organization and privacy controls.
-
-**Features:**
-- Drag & drop uploads
-- Albums & collections
-- Privacy levels
-- Redis caching
-- PWA support
-
-`Laravel 10` `Vue.js 3` `Inertia.js` `Tailwind CSS` `PostgreSQL` `Redis`
-
-</td>
-<td width="50%">
-
-### ✍️ Chyrp Modernized
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-E45A92?style=for-the-badge&logo=vercel&logoColor=white)](https://modern-chyrp-git-main-bhavya-chawats-projects.vercel.app/)
-
-Modern blogging platform with API-driven architecture and real-time updates.
-
-**Features:**
-- Rich content types
-- Real-time updates
-- Cyberpunk UI
-- Secure authentication
-- Responsive design
-
-`Next.js 14` `React 18` `Tailwind CSS` `Supabase`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🌊 OceanAI
-[![GitHub](https://img.shields.io/badge/GitHub-FFACAC?style=for-the-badge&logo=github&logoColor=5D2F77)](https://github.com/kriidevx/oceanai-website)
-
-Machine learning platform for ocean data analysis and visualization.
-
-**Capabilities:**
-- Interactive data visualization
-- ML model integration
-- Geospatial mapping
-- Predictive analytics
-
-`Python` `TensorFlow` `Flask` `Chart.js` `Leaflet.js`
-
-</td>
-<td width="50%">
-
-### 🎨 AI Image Generator
-[![GitHub](https://img.shields.io/badge/GitHub-FFACAC?style=for-the-badge&logo=github&logoColor=5D2F77)](https://github.com/kriidevx/ai-img-generator)
-
-AI-powered image generation from text prompts.
-
-**Features:**
-- Text-to-image generation
-- Multiple art styles
-- Fast processing
-- Gallery management
-- Batch generation
-
-`React` `OpenAI API` `Tailwind CSS` `Node.js`
-
-</td>
-</tr>
-</table>
-
-## 📊 GitHub Statistics
-
-<div align="center">
-  
-[![Kruthi's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kriidevx&custom_title=Development%20Journey&bg_color=3E1E68&color=FFACAC&line=E45A92&point=FFACAC&area_color=5D2F77&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=kriidevx&theme=default&hide_border=true&border_radius=10&date_format=M%20j%5B%2C%20Y%5D&background=3E1E68&ring=FFACAC&fire=E45A92&currStreakLabel=FFACAC&sideNums=FFACAC&currStreakNum=FFACAC&dates=E45A92&sideLabels=FFACAC&stroke=5D2F77&card_width=800" alt="GitHub Streak Stats" />
-</div>
-
-## 🎯 Achievements
-
-<div align="center">
-
-| Achievement | Details |
-|:---|:---|
-| **🎓 Education** | 2nd Year ISE @ RVCE Bangalore |
-| **💻 Portfolio** | 10+ full-stack applications |
-| **🎨 Frontend** | React, Vue.js, Tailwind CSS, ShadCN UI |
-| **⚙️ Backend** | Laravel, Node.js, PostgreSQL, Redis |
-| **☁️ DevOps** | AWS S3, Docker, Vercel, Supabase |
-| **📊 Data Science** | Python, ML, Data Visualization |
-
-</div>
-
-## 🌱 Currently
-
-<div align="center">
-
-```yaml
-Learning:
-  - Advanced React patterns
-  - Data science fundamentals
-  - System architecture
-  - Database optimization
-
-Building:
-  - Portfolio website 2.0
-  - Data visualization dashboard
-  - UI component library
-  - AI productivity tools
-
-Exploring:
-  - Web3 technologies
-  - GraphQL APIs
-  - Microservices
-  - Cloud-native development
+#### 2. 3D Facial Mesh Kinematic Forensics & Energy-Based Open-Set Deepfake Attribution
+```mermaid
+flowchart LR
+  VID["WhatsApp-Compressed<br/>Hindi / Kannada Video"] --> MESH["478-Landmark 3D Mesh<br/>Decouple 6-DoF Pose (R_t, T_t)"]
+  VID --> F0["Speech Prosody F0(t)<br/>& wav2vec 2.0 × DINOv2"]
+  MESH --> SYNC["Jaw/Lip Velocity ‖ė_jaw‖ × F0"]
+  F0 & SYNC --> EN["Helmholtz Free Energy<br/>E(z) = -T log Σ exp(f_k(z)/T)"]
+  EN -->|"E(z) ≤ τ"| ATTR["Dual Audio × Visual Attribution"]
+  EN -->|"E(z) > τ"| HDB["HDBSCAN Zero-Day Family Discovery"]
 ```
 
-</div>
+#### 3. StepSense ESP32 FreeRTOS, GaitGuard LP B&B & FEM-NET Multi-Krum Federated ML
+```mermaid
+flowchart LR
+  C1["ESP32 Core 1:<br/>50 Hz FSR + MPU6050"] -->|"Lock-Free Queue"| C0["ESP32 Core 0:<br/>BLE / Wi-Fi Serializer"]
+  C0 --> DTW["Sakoe-Chiba FastDTW<br/>O(N²) → O(N)"]
+  DTW --> BNB["LP Branch & Bound<br/>(>95% State Pruning)"]
+  HOSP["7 Hospital PyTorch MLPs"] --> KRUM["Multi-Krum L2² Envelope<br/>(0.83+ ROC AUC)"]
+```
 
-## 🐍 Contribution Snake
+</details>
+
+---
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kriidevx/kriidevx/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kriidevx/kriidevx/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/kriidevx/kriidevx/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kriidevx/kriidevx/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kriidevx/kriidevx/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/kriidevx/kriidevx/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
-</div>
-
-## 📫 Connect With Me
-
-<div align="center">
-
-**Open to collaborations, internships, and exciting projects**
-
-<a href="https://linkedin.com/in/kruthi-krishna-ba40072a0">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-E45A92?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:avkruthikrishna.is24@rvce.edu.in">
-  <img src="https://img.shields.io/badge/Email-Message-FFACAC?style=for-the-badge&logo=gmail&logoColor=5D2F77" />
-</a>
-<a href="https://github.com/kriidevx">
-  <img src="https://img.shields.io/badge/GitHub-Follow-5D2F77?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
-<br>
-
-<!-- Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=3E1E68&height=100&section=footer" />
-</div>
-
-<div align="center">
-  
-**Built with dedication by Kruthi Krishna**
-  
-![Made with Love](https://img.shields.io/badge/Made%20with-Passion-E45A92?style=for-the-badge&logo=heart&logoColor=white)
-  
 </div>
