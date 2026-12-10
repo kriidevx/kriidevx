@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://kruthikrishna.vercel.app">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg" />
-      <img alt="Kruthi Krishna — Systems & Applied AI Overview" src="./light_mode.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=5" />
+      <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg?v=5" />
+      <img alt="Kruthi Krishna — Systems & Applied AI Engineer" src="./light_mode.svg?v=5" width="100%" />
     </picture>
   </a>
 
@@ -19,20 +19,20 @@
 
   <p align="center">
     <a href="https://kruthikrishna.vercel.app/#selected">
-      <img src="./cards/dotmatrix-telemetry.svg" width="410" alt="National Telemetry" />
+      <img src="./cards/dotmatrix-telemetry.svg?v=5" width="410" alt="National Telemetry" />
     </a>
     <a href="https://kruthikrishna.vercel.app/#selected">
-      <img src="./cards/oled-benchmarks.svg" width="410" alt="Retrieval & Edge-AI Benchmarks" />
+      <img src="./cards/oled-benchmarks.svg?v=5" width="410" alt="Retrieval & Edge-AI Benchmarks" />
     </a>
   </p>
   <p align="center">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./cards/languages-dark.svg" />
-      <img src="./cards/languages-light.svg" width="410" alt="Commit-Weighted Languages" />
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/languages-dark.svg?v=5" />
+      <img src="./cards/languages-light.svg?v=5" width="410" alt="Commit-Weighted Languages" />
     </picture>
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./cards/systems-dark.svg" />
-      <img src="./cards/systems-light.svg" width="410" alt="Flagship Systems" />
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/systems-dark.svg?v=5" />
+      <img src="./cards/systems-light.svg?v=5" width="410" alt="Flagship Systems" />
     </picture>
   </p>
 </div>
