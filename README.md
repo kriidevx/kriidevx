@@ -10,7 +10,7 @@
   <br/><br/>
 
   <p>
-    <a href="https://kriidevx.vercel.app"><img src="https://img.shields.io/badge/Portfolio-kruthikrishna.vercel.app-163d9a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://kriidevx.vercel.app"><img src="https://img.shields.io/badge/Portfolio-kriidevx.vercel.app-163d9a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
     <a href="https://kriidevx.vercel.app/Kruthi_Krishna_Resume.pdf"><img src="https://img.shields.io/badge/Résumé-1--Page_PDF-9a4906?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume" /></a>
     <a href="https://www.linkedin.com/in/kruthi-krishna/"><img src="https://img.shields.io/badge/LinkedIn-kruthi--krishna-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://x.com/KruthiKrishna17"><img src="https://img.shields.io/badge/X-@KruthiKrishna17-111111?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
