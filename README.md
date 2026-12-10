@@ -1,38 +1,38 @@
 <div align="center">
-  <a href="https://kruthikrishna.vercel.app">
+  <a href="https://kruthikrishna-repo.vercel.app">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=5" />
-      <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg?v=5" />
-      <img alt="Kruthi Krishna — Systems & Applied AI Engineer" src="./light_mode.svg?v=5" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=6" />
+      <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg?v=6" />
+      <img alt="Kruthi Krishna — Systems & Applied AI Engineer" src="./light_mode.svg?v=6" width="100%" />
     </picture>
   </a>
 
   <br/><br/>
 
   <p>
-    <a href="https://kruthikrishna.vercel.app"><img src="https://img.shields.io/badge/Portfolio-kruthikrishna.vercel.app-163d9a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://kruthikrishna.vercel.app/Kruthi_Krishna_Resume.pdf"><img src="https://img.shields.io/badge/Résumé-1--Page_PDF-9a4906?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+    <a href="https://kruthikrishna-repo.vercel.app"><img src="https://img.shields.io/badge/Portfolio-kruthikrishna-repo.vercel.app-163d9a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://kruthikrishna-repo.vercel.app/Kruthi_Krishna_Resume.pdf"><img src="https://img.shields.io/badge/Résumé-1--Page_PDF-9a4906?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume" /></a>
     <a href="https://www.linkedin.com/in/kruthi-krishna/"><img src="https://img.shields.io/badge/LinkedIn-kruthi--krishna-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://x.com/KruthiKrishna17"><img src="https://img.shields.io/badge/X-@KruthiKrishna17-111111?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
     <a href="https://paxel.ycombinator.com/results/zei0zigd"><img src="https://img.shields.io/badge/YC_Paxel-Verified_Telemetry-f26522?style=flat-square&logo=ycombinator&logoColor=white" alt="YC Paxel" /></a>
   </p>
 
   <p align="center">
-    <a href="https://kruthikrishna.vercel.app/#selected">
-      <img src="./cards/dotmatrix-telemetry.svg?v=5" width="410" alt="National Telemetry" />
+    <a href="https://kruthikrishna-repo.vercel.app/#selected">
+      <img src="./cards/dotmatrix-telemetry.svg?v=6" width="410" alt="National Telemetry" />
     </a>
-    <a href="https://kruthikrishna.vercel.app/#selected">
-      <img src="./cards/oled-benchmarks.svg?v=5" width="410" alt="Retrieval & Edge-AI Benchmarks" />
+    <a href="https://kruthikrishna-repo.vercel.app/#selected">
+      <img src="./cards/oled-benchmarks.svg?v=6" width="410" alt="Retrieval & Edge-AI Benchmarks" />
     </a>
   </p>
   <p align="center">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./cards/languages-dark.svg?v=5" />
-      <img src="./cards/languages-light.svg?v=5" width="410" alt="Commit-Weighted Languages" />
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/languages-dark.svg?v=6" />
+      <img src="./cards/languages-light.svg?v=6" width="410" alt="Commit-Weighted Languages" />
     </picture>
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./cards/systems-dark.svg?v=5" />
-      <img src="./cards/systems-light.svg?v=5" width="410" alt="Flagship Systems" />
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/systems-dark.svg?v=6" />
+      <img src="./cards/systems-light.svg?v=6" width="410" alt="Flagship Systems" />
     </picture>
   </p>
 </div>
