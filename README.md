@@ -1,70 +1,95 @@
 <div align="center">
   <a href="https://kriidevx.vercel.app">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=10" />
-      <img alt="Kruthi Krishna" src="./light_mode.svg?v=10" width="260" />
+      <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=11" />
+      <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg?v=11" />
+      <img alt="Kruthi Krishna — Systems & Applied AI Overview" src="./light_mode.svg?v=11" width="100%" />
     </picture>
   </a>
+
+  <br/><br/>
+
+  <p>
+    <a href="https://kriidevx.vercel.app"><img src="https://img.shields.io/badge/Portfolio-kruthikrishna.vercel.app-163d9a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://kriidevx.vercel.app/Kruthi_Krishna_Resume.pdf"><img src="https://img.shields.io/badge/Résumé-1--Page_PDF-9a4906?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+    <a href="https://www.linkedin.com/in/kruthi-krishna/"><img src="https://img.shields.io/badge/LinkedIn-kruthi--krishna-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://x.com/KruthiKrishna17"><img src="https://img.shields.io/badge/X-@KruthiKrishna17-111111?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+    <a href="https://paxel.ycombinator.com/results/zei0zigd"><img src="https://img.shields.io/badge/YC_Paxel-Verified_Telemetry-f26522?style=flat-square&logo=ycombinator&logoColor=white" alt="YC Paxel" /></a>
+  </p>
+
+  <p align="center">
+    <a href="https://kriidevx.vercel.app/#selected">
+      <img src="./cards/dotmatrix-telemetry.svg?v=11" width="410" alt="National Telemetry" />
+    </a>
+    <a href="https://kriidevx.vercel.app/#selected">
+      <img src="./cards/oled-benchmarks.svg?v=11" width="410" alt="Retrieval & Edge-AI Benchmarks" />
+    </a>
+  </p>
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/languages-dark.svg?v=11" />
+      <img src="./cards/languages-light.svg?v=11" width="410" alt="Commit-Weighted Languages" />
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/systems-dark.svg?v=11" />
+      <img src="./cards/systems-light.svg?v=11" width="410" alt="Flagship Systems" />
+    </picture>
+  </p>
 </div>
 
-### Kruthi Krishna
+---
 
-A twenty-year-old systems & applied-AI engineer at RVCE Bengaluru. I like turning hard constraints into solid code: retrieval margins, race-safe SQL, on-device GGUF, dual-core FreeRTOS, and forensics that survive WhatsApp.
+### Flagship Systems, Patents & Research
 
-<p align="center">
-  <a href="https://kriidevx.vercel.app">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://kriidevx.vercel.app/Kruthi_Krishna_Resume.pdf">Résumé (PDF)</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/kruthi-krishna/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://x.com/KruthiKrishna17">X</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:avkruthikrishna.is24@rvce.edu.in">Email</a>
-  &nbsp;·&nbsp;
-  Bengaluru, India
-</p>
-
-I make systems that have to work under noise: catalog slang, last-unit stock races, offline phones, poisoned hospital gradients, and recompressed deepfakes. Eval first. Kernels over prompts.
-
-<p align="center">
-  <a href="https://www.thehindu.com/news/national/karnataka/two-bengaluru-students-selected-for-finals-of-indias-young-innovators-samsung-solve-2026/article71571896.ece">Samsung Solve #2 / 39,000+</a>
-  &nbsp;·&nbsp;
-  DeepMind Top 10
-  &nbsp;·&nbsp;
-  Vision 2047 Top 10
-  &nbsp;·&nbsp;
-  Dual patents
-  &nbsp;·&nbsp;
-  10,000+ builders in 11 days
-</p>
-
-## Systems
-
-[stepsense-pro](https://github.com/kriidevx/stepsense-pro) · [gaitguard](https://github.com/kriidevx/gaitguard) · [mnemo](https://github.com/kriidevx/mnemo) · [fem-net](https://github.com/kriidevx/fem-net) · [VoiceGuard-AI](https://github.com/kriidevx/VoiceGuard-AI) · [bharosa-pay](https://github.com/kriidevx/bharosa-pay) · [algovibe](https://github.com/kriidevx/algovibe) · [AccessAI](https://github.com/kriidevx/AccessAI)
+| System | Core Mechanism | Proof / Recognition |
+| :--- | :--- | :--- |
+| **[StepSense Pro](https://github.com/kriidevx/stepsense-pro) & [GaitGuard](https://github.com/kriidevx/gaitguard)** | Dual-core ESP32 FreeRTOS piezo-resistive insole (`Core 1` 50 Hz ADC/IMU) + $O(N)$ `FastDTW` + LP Branch-and-Bound (`>95%` state pruning) | **Samsung Solve for Tomorrow #2 Nationwide** (of 39,000+) · **2nd Patent Pending** · **[The Hindu](https://www.thehindu.com/news/national/karnataka/two-bengaluru-students-selected-for-finals-of-indias-young-innovators-samsung-solve-2026/article71571896.ece)** |
+| **ENCOREGY Nanogenerator** | Hygroelectric & triboelectric droplet/footstep energy harvesting modeled via Arduino + MATLAB | **Indian Utility Patent Filed** (`App No. 202641084812`) · **100/100 RVCE Best Project** |
+| **3D Facial Kinematic Forensics** | 478-pt 3D mesh decoupling 6-DoF pose from jaw/lip velocity $\times F_0$ prosody + `wav2vec 2.0 × DINOv2` Helmholtz energy OOD + `HDBSCAN` | **First-Author Research** (Dept. of ISE, RVCE Bengaluru, 2026) · **20-p ICMR FIW Grant Co-Author** |
+| **[FEM-NET](https://github.com/kriidevx/fem-net)** | Flower (`flwr`) + Byzantine-resilient Multi-Krum pairwise $L_2^2$ clinical federated ML + sub-second PubMed RAG | **Google DeepMind Hackathon Top 10** · **WitcHunt Finalist** · **0.83+ ROC AUC** (8K+ records) |
+| **[Mnemo](https://github.com/kriidevx/mnemo)** | React Native + `llama.rn` C++ `Qwen2.5-1.5B` Q4_K_M GGUF (`n_gpu_layers: 99`) + `<5 ms` Ebbinghaus SQLite memory DAG | **Top-10 National AI Ranking** · 100% offline, zero cloud |
+| **[VoiceGuard-AI](https://github.com/kriidevx/VoiceGuard-AI)** | 3-channel $[M, \Delta M, \Delta^2 M]$ Mel-velocity/acceleration CNN + Android live detector | **Google Vision 2047 Top 10 Nationally** (of 145+ teams) · **94% acc in `<100 ms`** |
+| **[BharosaPay](https://github.com/kriidevx/bharosa-pay) & [AlgoVibe](https://github.com/kriidevx/algovibe)** | Coupled `User ↔ Device_ID` bipartite UPI fraud graph (42 vectors); 5-key Round-Robin 429 failover AI judge | **10,000+ builders in 11 days** (Tech4Bharat ₹15L RAG grader) · **[algovibervce.vercel.app](https://algovibervce.vercel.app)** |
 
 <details>
-<summary><strong>The eight, with links</strong></summary>
+<summary><strong>Expand System Architecture Blueprints (Mermaid)</strong></summary>
 <br/>
 
-- **[stepsense-pro](https://github.com/kriidevx/stepsense-pro)** · C++ / FreeRTOS. Dual-core ESP32 plantar-pressure + IMU telemetry pinned at 50 Hz. **Samsung Solve for Tomorrow #2 nationwide** (of 39,000+).
-- **[gaitguard](https://github.com/kriidevx/gaitguard)** · TypeScript. Sakoe-Chiba FastDTW $O(N)$ stride alignment and LP Branch-and-Bound clinic triage that prunes **>95%** of combinatorial states.
-- **[mnemo](https://github.com/kriidevx/mnemo)** · React Native / llama.rn. On-device Qwen2.5-1.5B Q4_K_M GGUF with `n_gpu_layers: 99` and an Ebbinghaus memory DAG ranked in **<5 ms**. 100% offline.
-- **[fem-net](https://github.com/kriidevx/fem-net)** · PyTorch / Flower. Byzantine-resilient Multi-Krum $L_2^2$ federated learning across 7 clinical MLPs. **Google DeepMind Hackathon Top 10** · 0.83+ ROC AUC.
-- **[VoiceGuard-AI](https://github.com/kriidevx/VoiceGuard-AI)** · TensorFlow. 3-channel Mel $[M,\Delta M,\Delta^2 M]$ CNN for live Opus/WebM deepfake audio. **Google Vision 2047 Top 10** · 94% in <100 ms.
-- **[bharosa-pay](https://github.com/kriidevx/bharosa-pay)** · FastAPI / NetworkX. `User \leftrightarrow Device_ID` bipartite UPI mule-ring detection with a 42-vector pre-PIN risk firewall.
-- **[algovibe](https://github.com/kriidevx/algovibe)** · Next.js / Supabase RLS. 5-key Round-Robin temp-0 JSON-schema LLM judge. Scaled to **10,000+ builders in 11 days** at Tech4Bharat.
-- **[AccessAI](https://github.com/kriidevx/AccessAI)** · Python. 60 mm StereoSGBM disparity + 300-iter RANSAC/SVD floor plane for assistive navigation.
+#### 1. 3D Facial Mesh Kinematic Forensics & Energy-Based Open-Set Deepfake Attribution
+```mermaid
+flowchart LR
+  VID["WhatsApp-Compressed<br/>Hindi / Kannada Video"] --> MESH["478-Landmark 3D Mesh<br/>Decouple 6-DoF Pose (R_t, T_t)"]
+  VID --> F0["Speech Prosody F0(t)<br/>& wav2vec 2.0 × DINOv2"]
+  MESH --> SYNC["Jaw/Lip Velocity ‖ė_jaw‖ × F0"]
+  F0 & SYNC --> EN["Helmholtz Free Energy<br/>E(z) = -T log Σ exp(f_k(z)/T)"]
+  EN -->|"E(z) ≤ τ"| ATTR["Dual Audio × Visual Attribution"]
+  EN -->|"E(z) > τ"| HDB["HDBSCAN Zero-Day Family Discovery"]
+```
+
+#### 2. StepSense ESP32 FreeRTOS, GaitGuard LP B&B & FEM-NET Multi-Krum Federated ML
+```mermaid
+flowchart LR
+  C1["ESP32 Core 1:<br/>50 Hz FSR + MPU6050"] -->|"Lock-Free Queue"| C0["ESP32 Core 0:<br/>BLE / Wi-Fi Serializer"]
+  C0 --> DTW["Sakoe-Chiba FastDTW<br/>O(N²) → O(N)"]
+  DTW --> BNB["LP Branch & Bound<br/>(>95% State Pruning)"]
+  HOSP["7 Hospital PyTorch MLPs"] --> KRUM["Multi-Krum L2² Envelope<br/>(0.83+ ROC AUC)"]
+```
+
+#### 3. Mnemo — Zero-Cloud 99-Layer GGUF & Ebbinghaus Memory DAG
+```mermaid
+flowchart LR
+  L["1. Listener Node"] --> R["2. Reasoner Node<br/>Ebbinghaus R(Δt)=exp(-Δt/S) (<5ms)"]
+  R --> G["3. Generator Node<br/>llama.rn Qwen2.5-1.5B (99 GPU Layers)"]
+```
 
 </details>
 
-## Patents & research
+---
 
-- **ENCOREGY** — Indian Utility Patent filed (`App No. 202641084812`): hygroelectric / triboelectric nanogenerator. 100/100 RVCE Best Project.
-- **StepSense** — 2nd patent pending; co-author on a 20-page ICMR First-in-the-World clinical grant proposal.
-- **3D Facial Kinematic Forensics** — first-author research (RVCE ISE): 478-pt mesh · jaw/lip velocity × $F_0$ · `wav2vec 2.0 × DINOv2` energy OOD + HDBSCAN for WhatsApp-compressed Hindi/Kannada media.
-
-```text
-Systems   FreeRTOS, ESP32, StereoSGBM, RANSAC/SVD, PL/pgSQL, Next.js, Expo
-AI/ML     pgvector HNSW, RRF, Multi-Krum, llama.cpp/GGUF, Mel-Δ² CNNs, wav2vec
-```
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kriidevx/kriidevx/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kriidevx/kriidevx/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/kriidevx/kriidevx/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
