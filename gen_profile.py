@@ -20,8 +20,8 @@ MATRIX_X, MATRIX_Y = 36, 36
 COLS, ROWS = 52, 58
 CELL = 5.4
 DOT_R = 1.85
-MATRIX_W = round(COLS * CELL, 1)
-MATRIX_H = round(ROWS * CELL, 1)
+MATRIX_W = COLS * CELL
+MATRIX_H = ROWS * CELL
 PANEL_X = 360
 
 # Chip catalog (label, color family)

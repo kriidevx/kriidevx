@@ -1,56 +1,45 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="342" viewBox="0 0 410 342"
-  font-family="Consolas,'JetBrains Mono',monospace">
-<rect width="410" height="342" rx="14" fill="#ffffff" stroke="#e5e2da" stroke-width="1"/>
-<text x="18" y="28" fill="#1c1b19" font-size="13" font-weight="800"
-  font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">Flagship Systems</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="219" viewBox="0 0 440 195" fill="none" role="img" aria-label="Flagship engineering systems">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; }
+  .title { font-size: 12px; font-weight: 600; fill: #656d76; letter-spacing: 0.05em; text-transform: uppercase; }
+  .repo { font-size: 13px; font-weight: 700; fill: #0969da; }
+  .desc { font-size: 12px; fill: #656d76; }
+  .tag { font-size: 10.5px; font-weight: 700; fill: #0969da; }
+  .fade { animation: fade 0.45s ease-out both; }
+  @keyframes fade { from { opacity: 0; transform: translateX(-5px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="439" height="194" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="20" y="28" class="title">Flagship Systems · Production &amp; National Top-10</text>
 
-  <g transform="translate(18,52)">
-    <rect x="0" y="-14" width="374" height="28" rx="8" fill="#f3f1eb" stroke="#e5e2da" stroke-width="1"/>
-    <text x="12" y="4" fill="#2456dc" font-size="11" font-weight="700">stepsense-pro</text>
-    <text x="128" y="4" fill="#5f5b53" font-size="10.5">Dual-core ESP32 FreeRTOS gait telemetry</text>
-    <text x="362" y="4" fill="#146a32" font-size="10" font-weight="700" text-anchor="end">Samsung #2</text>
+  <g class="fade" style="animation-delay:160ms" transform="translate(20,52)">
+    <text x="0" y="0" class="repo">hardzy.shop</text>
+    <text x="118" y="0" class="desc">2-Pass Visual RAG · 392-LOC SQL Kernel</text>
+    <rect x="334" y="-12" width="68" height="17" rx="8.5" fill="#ddf4ff"/>
+    <text x="368" y="0" class="tag" text-anchor="middle">2,389 SKUs</text>
   </g>
-  <g transform="translate(18,86)">
-    <rect x="0" y="-14" width="374" height="28" rx="8" fill="#f3f1eb" stroke="#e5e2da" stroke-width="1"/>
-    <text x="12" y="4" fill="#2456dc" font-size="11" font-weight="700">gaitguard</text>
-    <text x="128" y="4" fill="#5f5b53" font-size="10.5">O(N) FastDTW + LP Branch-and-Bound</text>
-    <text x="362" y="4" fill="#146a32" font-size="10" font-weight="700" text-anchor="end">&gt;95% pruned</text>
+  <g class="fade" style="animation-delay:245ms" transform="translate(20,81)">
+    <text x="0" y="0" class="repo">stepsense-pro</text>
+    <text x="118" y="0" class="desc">Dual-Core ESP32 RTOS · Samsung #2</text>
+    <rect x="334" y="-12" width="68" height="17" rx="8.5" fill="#ddf4ff"/>
+    <text x="368" y="0" class="tag" text-anchor="middle">Patent #2</text>
   </g>
-  <g transform="translate(18,120)">
-    <rect x="0" y="-14" width="374" height="28" rx="8" fill="#f3f1eb" stroke="#e5e2da" stroke-width="1"/>
-    <text x="12" y="4" fill="#2456dc" font-size="11" font-weight="700">mnemo</text>
-    <text x="128" y="4" fill="#5f5b53" font-size="10.5">99-layer mobile GGUF + Ebbinghaus DAG</text>
-    <text x="362" y="4" fill="#146a32" font-size="10" font-weight="700" text-anchor="end">&lt;5 ms offline</text>
+  <g class="fade" style="animation-delay:330ms" transform="translate(20,110)">
+    <text x="0" y="0" class="repo">fem-net</text>
+    <text x="118" y="0" class="desc">Multi-Krum L2² Federated ML · PubMed</text>
+    <rect x="334" y="-12" width="68" height="17" rx="8.5" fill="#ddf4ff"/>
+    <text x="368" y="0" class="tag" text-anchor="middle">DeepMind #10</text>
   </g>
-  <g transform="translate(18,154)">
-    <rect x="0" y="-14" width="374" height="28" rx="8" fill="#f3f1eb" stroke="#e5e2da" stroke-width="1"/>
-    <text x="12" y="4" fill="#2456dc" font-size="11" font-weight="700">fem-net</text>
-    <text x="128" y="4" fill="#5f5b53" font-size="10.5">Multi-Krum Byzantine FL + PubMed RAG</text>
-    <text x="362" y="4" fill="#146a32" font-size="10" font-weight="700" text-anchor="end">DeepMind #10</text>
+  <g class="fade" style="animation-delay:415ms" transform="translate(20,139)">
+    <text x="0" y="0" class="repo">mnemo</text>
+    <text x="118" y="0" class="desc">99-Layer Mobile GGUF · Ebbinghaus DAG</text>
+    <rect x="334" y="-12" width="68" height="17" rx="8.5" fill="#ddf4ff"/>
+    <text x="368" y="0" class="tag" text-anchor="middle">&lt;5ms Offline</text>
   </g>
-  <g transform="translate(18,188)">
-    <rect x="0" y="-14" width="374" height="28" rx="8" fill="#f3f1eb" stroke="#e5e2da" stroke-width="1"/>
-    <text x="12" y="4" fill="#2456dc" font-size="11" font-weight="700">VoiceGuard-AI</text>
-    <text x="128" y="4" fill="#5f5b53" font-size="10.5">3-ch Mel-Δ² CNN deepfake detector</text>
-    <text x="362" y="4" fill="#146a32" font-size="10" font-weight="700" text-anchor="end">Vision #10</text>
-  </g>
-  <g transform="translate(18,222)">
-    <rect x="0" y="-14" width="374" height="28" rx="8" fill="#f3f1eb" stroke="#e5e2da" stroke-width="1"/>
-    <text x="12" y="4" fill="#2456dc" font-size="11" font-weight="700">bharosa-pay</text>
-    <text x="128" y="4" fill="#5f5b53" font-size="10.5">UPI bipartite mule-ring graph engine</text>
-    <text x="362" y="4" fill="#146a32" font-size="10" font-weight="700" text-anchor="end">42 vectors</text>
-  </g>
-  <g transform="translate(18,256)">
-    <rect x="0" y="-14" width="374" height="28" rx="8" fill="#f3f1eb" stroke="#e5e2da" stroke-width="1"/>
-    <text x="12" y="4" fill="#2456dc" font-size="11" font-weight="700">algovibe</text>
-    <text x="128" y="4" fill="#5f5b53" font-size="10.5">5-key Round-Robin LLM contest judge</text>
-    <text x="362" y="4" fill="#146a32" font-size="10" font-weight="700" text-anchor="end">10k builders</text>
-  </g>
-  <g transform="translate(18,290)">
-    <rect x="0" y="-14" width="374" height="28" rx="8" fill="#f3f1eb" stroke="#e5e2da" stroke-width="1"/>
-    <text x="12" y="4" fill="#2456dc" font-size="11" font-weight="700">AccessAI</text>
-    <text x="128" y="4" fill="#5f5b53" font-size="10.5">StereoSGBM + RANSAC/SVD floor plane</text>
-    <text x="362" y="4" fill="#146a32" font-size="10" font-weight="700" text-anchor="end">edge CV</text>
+  <g class="fade" style="animation-delay:500ms" transform="translate(20,168)">
+    <text x="0" y="0" class="repo">VoiceGuard-AI</text>
+    <text x="118" y="0" class="desc">3-Ch Mel-Delta CNN · &lt;100ms Inference</text>
+    <rect x="334" y="-12" width="68" height="17" rx="8.5" fill="#ddf4ff"/>
+    <text x="368" y="0" class="tag" text-anchor="middle">Vision #10</text>
   </g>
 </svg>
