@@ -1,4 +1,4 @@
-"""Andrew6rant-style profile banner: LED matrix + neofetch panel. Pedro-style cards."""
+"""Cracked profile banner: LED matrix + measurable wins."""
 from __future__ import annotations
 
 import urllib.request
@@ -13,7 +13,6 @@ CARDS.mkdir(exist_ok=True)
 AVATAR_URL = "https://avatars.githubusercontent.com/u/199760059?v=4&s=460"
 AVATAR_PATH = ROOT / "avatar.jpg"
 
-# Banner
 W, H = 985, 530
 COLS, ROWS = 48, 56
 CELL = 5.35
@@ -21,9 +20,7 @@ DOT_R = 1.75
 MX, MY = 28, 28
 MW = round(COLS * CELL, 1)
 MH = round(ROWS * CELL, 1)
-PX = 360  # panel text x (matches Andrew)
-
-SITE = "https://kriidevx.vercel.app"
+PX = 355
 
 
 def download_avatar() -> Image.Image:
@@ -45,53 +42,46 @@ def lum(r: int, g: int, b: int) -> float:
     return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255.0
 
 
-def pad_dots(key: str, value: str, total: int = 52) -> str:
-    """Andrew-style dotted leaders between key and value."""
-    used = len(key) + len(value)
-    n = max(2, total - used)
-    return f"{key}{'.' * n}{value}"
-
-
 THEME = {
     "dark": {
         "bg": "#161b22",
-        "ink": "#c9d1d9",
+        "ink": "#e6edf3",
         "key": "#ffa657",
         "value": "#a5d6ff",
-        "cc": "#616e7f",
+        "cc": "#6e7681",
         "add": "#3fb950",
-        "del": "#f85149",
+        "muted": "#8b949e",
         "matrix_bg": "#0d1117",
         "frame": "#30363d",
         "floor": 0.11,
-        "card_bg": "#0d1117",
-        "card_panel": "#161b22",
+        "card_panel": "#0d1117",
         "hair": "#30363d",
-        "muted": "#8b949e",
         "title": "#e6edf3",
         "blue": "#58a6ff",
-        "green": "#3fb950",
+        "metric": "#3fb950",
     },
     "light": {
-        "bg": "#f6f8fa",
+        "bg": "#ffffff",
         "ink": "#1f2328",
         "key": "#953800",
         "value": "#0550ae",
         "cc": "#656d76",
         "add": "#1a7f37",
-        "del": "#cf222e",
+        "muted": "#656d76",
         "matrix_bg": "#1f2328",
         "frame": "#d0d7de",
         "floor": 0.08,
-        "card_bg": "#ffffff",
-        "card_panel": "#ffffff",
+        "card_panel": "#f6f8fa",
         "hair": "#d0d7de",
-        "muted": "#656d76",
         "title": "#1f2328",
         "blue": "#0969da",
-        "green": "#1a7f37",
+        "metric": "#1a7f37",
     },
 }
+
+
+def esc(s: str) -> str:
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
 def matrix(img: Image.Image, t: dict) -> str:
@@ -124,37 +114,19 @@ def matrix(img: Image.Image, t: dict) -> str:
     return "\n".join(lines)
 
 
-def kv(t: dict, y: int, key: str, value: str, width: int = 54) -> str:
-    """One neofetch row as tspans."""
-    dots_n = max(2, width - len(key) - len(value))
-    return (
-        f'<tspan x="{PX}" y="{y}" class="cc">. </tspan>'
-        f'<tspan class="key">{esc(key)}</tspan>'
-        f'<tspan class="cc">: {"." * dots_n} </tspan>'
-        f'<tspan class="value">{esc(value)}</tspan>'
-    )
-
-
-def esc(s: str) -> str:
-    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-
-
 def banner(mode: str, img: Image.Image) -> str:
     t = THEME[mode]
-    css = """
-@font-face {
+    css = f"""
+@font-face {{
   src: local('Consolas'), local('Consolas Bold');
   font-family: 'ConsolasFallback';
   font-display: swap;
-  size-adjust: 109%;
-}
-.key { fill: KEY; }
-.value { fill: VALUE; }
-.cc { fill: CC; }
-.add { fill: ADD; }
-text, tspan { white-space: pre; }
-""".replace("KEY", t["key"]).replace("VALUE", t["value"]).replace("CC", t["cc"]).replace("ADD", t["add"])
-
+  size-adjust: 105%;
+}}
+.metric {{ fill: {t["metric"]}; font-weight: 700; }}
+.note {{ fill: {t["muted"]}; }}
+text, tspan {{ white-space: pre; }}
+"""
     for i in range(1, 25):
         css += f".w{i}{{animation:wave 3.1s ease-in-out infinite}}\n"
     css += """
@@ -168,80 +140,106 @@ text, tspan { white-space: pre; }
 }
 """
 
-    # Right panel — Andrew neofetch layout
-    rows = []
-    y = 30
-    rows.append(
-        f'<tspan x="{PX}" y="{y}" fill="{t["ink"]}">kruthi@krishna</tspan>'
-        f'<tspan fill="{t["cc"]}"> ————————————————————————</tspan>'
+    wins = [
+        ("#2 / 39,000+", "Samsung Solve for Tomorrow nationwide"),
+        ("DeepMind Top 10", "FEM-NET Multi-Krum clinical FL"),
+        ("Vision 2047 #10", "VoiceGuard Mel-\u03942 CNN \u00b7 94% <100ms"),
+        ("10,000+ / 11 days", "Tech4Bharat builders \u00b7 AlgoVibe judge"),
+        ("99-layer GGUF", "on-device Qwen \u00b7 Ebbinghaus DAG <5ms"),
+        (">95% pruned", "LP Branch-and-Bound \u00b7 FastDTW O(N)"),
+        ("2 patents", "ENCOREGY filed \u00b7 StepSense pending"),
+        ("0.83+ ROC AUC", "Byzantine-resilient federated ML"),
+    ]
+
+    lines = []
+    lines.append(
+        f'<tspan x="{PX}" y="42" fill="{t["ink"]}" font-size="22" font-weight="800" '
+        f"font-family=\"-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif\">"
+        f"Hi, I'm Kruthi Krishna.</tspan>"
     )
-    y = 54
-    for key, val, w in [
-        ("Role", "systems / applied-AI engineer", 52),
-        ("Host", "RVCE Bengaluru · ISE · 20", 52),
-        ("Focus", "retrieval · FreeRTOS · GGUF · forensics", 52),
-        ("Kernel", "eval-first · race-safe SQL · on-device", 52),
-    ]:
-        rows.append(kv(t, y, key, val, w))
-        y += 22
-
-    y += 8
-    rows.append(
-        f'<tspan x="{PX}" y="{y}" fill="{t["ink"]}">- Stack </tspan>'
-        f'<tspan fill="{t["cc"]}">—————————————————————————————</tspan>'
+    lines.append(
+        f'<tspan x="{PX}" y="72" fill="{t["key"]}" font-size="13" font-weight="700">'
+        f"systems / applied-AI \u00b7 20 \u00b7 RVCE</tspan>"
     )
-    y += 24
-    for key, val, w in [
-        ("Languages", "TypeScript, Python, C++, Dart, SQL", 52),
-        ("Systems", "Next.js, pgvector, PyTorch, llama.cpp", 52),
-        ("Embedded", "ESP32 FreeRTOS, StereoSGBM, RANSAC", 52),
-        ("AI", "RRF · Multi-Krum · Mel-Δ² · wav2vec", 52),
-    ]:
-        rows.append(kv(t, y, key, val, w))
-        y += 22
-
-    y += 8
-    rows.append(
-        f'<tspan x="{PX}" y="{y}" fill="{t["ink"]}">- Proof </tspan>'
-        f'<tspan fill="{t["cc"]}">—————————————————————————————</tspan>'
+    lines.append(
+        f'<tspan x="{PX}" y="102" fill="{t["muted"]}" font-size="13.5" '
+        f"font-family=\"-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif\">"
+        f"I make retrieval deterministic, FreeRTOS race-free,</tspan>"
     )
-    y += 24
-    for key, val, w in [
-        ("Samsung", "Solve for Tomorrow #2 / 39,000+", 52),
-        ("DeepMind", "Hackathon Top 10 · FEM-NET", 52),
-        ("Vision2047", "Top 10 · VoiceGuard-AI", 52),
-        ("Patents", "2 (ENCOREGY filed · StepSense pending)", 52),
-    ]:
-        rows.append(kv(t, y, key, val, w))
-        y += 22
-
-    y += 8
-    rows.append(
-        f'<tspan x="{PX}" y="{y}" fill="{t["ink"]}">- Contact </tspan>'
-        f'<tspan fill="{t["cc"]}">———————————————————————————</tspan>'
+    lines.append(
+        f'<tspan x="{PX}" y="122" fill="{t["muted"]}" font-size="13.5" '
+        f"font-family=\"-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif\">"
+        f"GGUF stay on-device, and forensics survive WhatsApp.</tspan>"
     )
-    y += 24
-    for key, val, w in [
-        ("Portfolio", "kriidevx.vercel.app", 52),
-        ("GitHub", "github.com/kriidevx", 52),
-        ("LinkedIn", "kruthi-krishna", 52),
-        ("Email", "avkruthikrishna.is24@rvce.edu.in", 52),
-    ]:
-        rows.append(kv(t, y, key, val, w))
-        y += 22
+    lines.append(
+        f'<tspan x="{PX}" y="152" fill="{t["ink"]}" font-size="13" font-weight="600" '
+        f"font-family=\"-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif\">"
+        f"Eval first. Kernels over prompts. I just love technology.</tspan>"
+    )
+    lines.append(
+        f'<tspan x="{PX}" y="186" fill="{t["cc"]}" font-size="11" font-weight="700" '
+        f'letter-spacing="1.5">MEASURABLE WINS</tspan>'
+    )
 
-    body = "\n".join(rows)
+    y = 214
+    for metric, note in wins:
+        lines.append(
+            f'<tspan x="{PX}" y="{y}" class="metric" font-size="13.5">{esc(metric)}</tspan>'
+            f'<tspan dx="16" class="note" font-size="12.5">{esc(note)}</tspan>'
+        )
+        y += 26
 
+    lines.append(
+        f'<tspan x="{PX}" y="448" fill="{t["value"]}" font-size="12">'
+        f"kriidevx.vercel.app  \u00b7  github.com/kriidevx</tspan>"
+    )
+    lines.append(
+        f'<tspan x="{PX}" y="478" fill="{t["add"]}" font-size="12" font-weight="700">'
+        f"Dual patent inventor \u00b7 YC SUS \u00b7 ICMR FIW co-author</tspan>"
+    )
+
+    body = "\n".join(lines)
     return f'''<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="{W}px" height="{H}px" viewBox="0 0 {W} {H}"
-  font-family="ConsolasFallback,Consolas,monospace" font-size="14.5px"
+  font-family="ConsolasFallback,Consolas,monospace" font-size="14px"
   role="img" aria-label="Kruthi Krishna">
 <style>{css}</style>
 <rect width="{W}" height="{H}" fill="{t["bg"]}" rx="15"/>
 {matrix(img, t)}
-<text x="{PX}" y="30" fill="{t["ink"]}">
+<text x="{PX}" y="42">
 {body}
 </text>
+</svg>
+'''
+
+
+def card_wins(mode: str) -> str:
+    t = THEME[mode]
+    wins = [
+        ("#2 / 39k", "Samsung Solve"),
+        ("Top 10", "DeepMind"),
+        ("Top 10", "Vision 2047"),
+        ("10k / 11d", "Tech4Bharat"),
+        ("99L", "on-device GGUF"),
+        (">95%", "LP B&B pruned"),
+    ]
+    cells = []
+    for i, (m, n) in enumerate(wins):
+        col, rowi = i % 3, i // 3
+        x, y = 16 + col * 126, 44 + rowi * 70
+        cells.append(f'''
+  <g transform="translate({x},{y})">
+    <rect width="118" height="60" rx="10" fill="{t["card_panel"]}" stroke="{t["hair"]}"/>
+    <text x="10" y="26" fill="{t["metric"]}" font-size="15" font-weight="800">{esc(m)}</text>
+    <text x="10" y="46" fill="{t["muted"]}" font-size="11">{esc(n)}</text>
+  </g>''')
+    bg = "#ffffff" if mode == "light" else "#161b22"
+    return f'''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="198" viewBox="0 0 410 198"
+  font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+<rect width="410" height="198" rx="12" fill="{bg}" stroke="{t["hair"]}"/>
+<text x="16" y="28" fill="{t["title"]}" font-size="13" font-weight="700">Proof</text>
+{''.join(cells)}
 </svg>
 '''
 
@@ -249,57 +247,28 @@ text, tspan { white-space: pre; }
 def card_systems(mode: str) -> str:
     t = THEME[mode]
     items = [
-        ("stepsense-pro", "ESP32 FreeRTOS gait · Samsung #2"),
-        ("gaitguard", "FastDTW O(N) · LP B&B >95%"),
-        ("mnemo", "99-layer GGUF · Ebbinghaus DAG"),
-        ("fem-net", "Multi-Krum FL · DeepMind #10"),
-        ("VoiceGuard-AI", "Mel-Δ² CNN · Vision #10"),
-        ("algovibe", "5-key judge · 10k builders / 11d"),
+        ("stepsense-pro", "ESP32 FreeRTOS \u00b7 Samsung #2"),
+        ("mnemo", "99-layer GGUF \u00b7 <5ms DAG"),
+        ("fem-net", "Multi-Krum FL \u00b7 DeepMind #10"),
+        ("VoiceGuard-AI", "Mel-\u03942 \u00b7 Vision #10"),
+        ("gaitguard", "FastDTW O(N) \u00b7 >95% prune"),
+        ("algovibe", "5-key judge \u00b7 10k builders"),
     ]
     rows = []
     for i, (name, desc) in enumerate(items):
-        y = 48 + i * 28
+        y = 48 + i * 26
         rows.append(
-            f'<text x="20" y="{y}" fill="{t["blue"]}" font-size="12" font-weight="700">{esc(name)}</text>'
-            f'<text x="390" y="{y}" fill="{t["muted"]}" font-size="11.5" text-anchor="end">{esc(desc)}</text>'
+            f'<text x="18" y="{y}" fill="{t["blue"]}" font-size="12" font-weight="700" '
+            f'font-family="Consolas,monospace">{esc(name)}</text>'
+            f'<text x="392" y="{y}" fill="{t["muted"]}" font-size="11.5" text-anchor="end">{esc(desc)}</text>'
         )
-    h = 48 + len(items) * 28 + 16
+    h = 48 + len(items) * 26 + 14
+    bg = "#ffffff" if mode == "light" else "#161b22"
     return f'''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="{h}" viewBox="0 0 410 {h}"
-  font-family="Consolas,'JetBrains Mono',monospace">
-<rect width="410" height="{h}" rx="12" fill="{t["card_panel"]}" stroke="{t["hair"]}"/>
-<text x="20" y="28" fill="{t["title"]}" font-size="13" font-weight="700"
-  font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">Flagship systems</text>
-{''.join(rows)}
-</svg>
-'''
-
-
-def card_langs(mode: str) -> str:
-    t = THEME[mode]
-    langs = [
-        ("TypeScript", 44, "#3178c6"),
-        ("Python", 29, "#3572A5"),
-        ("SQL / PL/pgSQL", 11, "#336791"),
-        ("C++ / FreeRTOS", 9, "#f34b7d"),
-        ("Dart", 7, "#00B4AB"),
-    ]
-    rows = []
-    for i, (name, pct, color) in enumerate(langs):
-        y = 48 + i * 32
-        bw = int(370 * pct / 44)
-        rows.append(f'''
-  <text x="20" y="{y}" fill="{t["title"]}" font-size="12" font-weight="600">{esc(name)}</text>
-  <text x="390" y="{y}" fill="{t["muted"]}" font-size="11" text-anchor="end">{pct}%</text>
-  <rect x="20" y="{y + 6}" width="370" height="5" rx="2.5" fill="{t["card_bg"] if mode=="light" else "#21262d"}"/>
-  <rect x="20" y="{y + 6}" width="{bw}" height="5" rx="2.5" fill="{color}"/>''')
-    h = 48 + len(langs) * 32 + 20
-    return f'''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="{h}" viewBox="0 0 410 {h}"
-  font-family="Consolas,'JetBrains Mono',monospace">
-<rect width="410" height="{h}" rx="12" fill="{t["card_panel"]}" stroke="{t["hair"]}"/>
-<text x="20" y="28" fill="{t["title"]}" font-size="13" font-weight="700"
-  font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">Languages</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="{h}" viewBox="0 0 410 {h}">
+<rect width="410" height="{h}" rx="12" fill="{bg}" stroke="{t["hair"]}"/>
+<text x="18" y="28" fill="{t["title"]}" font-size="13" font-weight="700"
+  font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">Systems</text>
 {''.join(rows)}
 </svg>
 '''
@@ -309,13 +278,9 @@ def main() -> None:
     img = download_avatar()
     for mode in ("dark", "light"):
         (ROOT / f"{mode}_mode.svg").write_text(banner(mode, img), encoding="utf-8")
-        print("banner", mode)
-    (CARDS / "systems-dark.svg").write_text(card_systems("dark"), encoding="utf-8")
-    (CARDS / "systems-light.svg").write_text(card_systems("light"), encoding="utf-8")
-    (CARDS / "languages-dark.svg").write_text(card_langs("dark"), encoding="utf-8")
-    (CARDS / "languages-light.svg").write_text(card_langs("light"), encoding="utf-8")
-    # remove old noisy cards from being featured
-    print("done")
+        (CARDS / f"proof-{mode}.svg").write_text(card_wins(mode), encoding="utf-8")
+        (CARDS / f"systems-{mode}.svg").write_text(card_systems(mode), encoding="utf-8")
+        print("ok", mode)
 
 
 if __name__ == "__main__":

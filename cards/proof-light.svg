@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="198" viewBox="0 0 410 198"
+  font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+<rect width="410" height="198" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="16" y="28" fill="#1f2328" font-size="13" font-weight="700">Proof</text>
+
+  <g transform="translate(16,44)">
+    <rect width="118" height="60" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="10" y="26" fill="#1a7f37" font-size="15" font-weight="800">#2 / 39k</text>
+    <text x="10" y="46" fill="#656d76" font-size="11">Samsung Solve</text>
+  </g>
+  <g transform="translate(142,44)">
+    <rect width="118" height="60" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="10" y="26" fill="#1a7f37" font-size="15" font-weight="800">Top 10</text>
+    <text x="10" y="46" fill="#656d76" font-size="11">DeepMind</text>
+  </g>
+  <g transform="translate(268,44)">
+    <rect width="118" height="60" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="10" y="26" fill="#1a7f37" font-size="15" font-weight="800">Top 10</text>
+    <text x="10" y="46" fill="#656d76" font-size="11">Vision 2047</text>
+  </g>
+  <g transform="translate(16,114)">
+    <rect width="118" height="60" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="10" y="26" fill="#1a7f37" font-size="15" font-weight="800">10k / 11d</text>
+    <text x="10" y="46" fill="#656d76" font-size="11">Tech4Bharat</text>
+  </g>
+  <g transform="translate(142,114)">
+    <rect width="118" height="60" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="10" y="26" fill="#1a7f37" font-size="15" font-weight="800">99L</text>
+    <text x="10" y="46" fill="#656d76" font-size="11">on-device GGUF</text>
+  </g>
+  <g transform="translate(268,114)">
+    <rect width="118" height="60" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="10" y="26" fill="#1a7f37" font-size="15" font-weight="800">&gt;95%</text>
+    <text x="10" y="46" fill="#656d76" font-size="11">LP B&amp;B pruned</text>
+  </g>
+</svg>
